@@ -29,7 +29,7 @@ footer{background:linear-gradient(110deg,#071b30,#0a3152);color:#d8e2ed}
 
 /* Distinct visual icons + unified Contact entry */
 (()=>{const run=()=>{
- document.querySelectorAll('a[href="contact.html"]').forEach(a=>{a.textContent='ارتباط با ما';a.setAttribute('aria-label','ارتباط با ما')});
+ document.querySelectorAll('nav a[href="contact.html"]').forEach(a=>a.remove());
  const paths={
  'مرکز آزمون':'<path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h5M8 16h8"/><path d="m15 11 2 2 4-5"/>',
  'آزمون جامع':'<path d="M5 3h14v18H5z"/><path d="M8 7h8M8 11h3m3 0h2M8 16h8"/>',
