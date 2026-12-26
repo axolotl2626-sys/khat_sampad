@@ -130,6 +130,53 @@ body{color:#241632}
 .plan-launch strong{color:#32145f!important}
 .plan-launch small{color:#51445f!important}
 .tab-arrow{color:#48206f!important}
+</style><style id="talk-panel-violet-polish">
+/* Cohesive violet treatment for the مشاوره تحصیلی area */
+#talk .panel{
+ background:linear-gradient(155deg,#fff 0%,#fdfaff 100%);
+ border:1px solid #e3d7ef;
+ box-shadow:0 12px 30px rgba(50,20,95,.09)
+}
+#talk .panel-head{border-bottom:1px solid #eee6f5;padding-bottom:16px;margin-bottom:18px}
+#talk .icon{
+ background:linear-gradient(145deg,#eee2f8,#e3d2f1)!important;
+ color:#48206f!important;
+ box-shadow:inset 0 0 0 1px #ddc9ed
+}
+#talk .panel h3{color:#32145f!important}
+#talk .panel-head p{color:#51445f!important}
+#talk .field label{color:#38234d!important;font-weight:800}
+#talk .field input,#talk .field select,#talk .field textarea{
+ color:#241632!important;background:#fff!important;border:1px solid #d9c9e8!important;
+ border-radius:11px;transition:border-color .18s,box-shadow .18s
+}
+#talk .field input::placeholder,#talk .field textarea::placeholder{color:#71627d!important;opacity:1}
+#talk .field input:focus,#talk .field select:focus,#talk .field textarea:focus{
+ border-color:#7446a8!important;box-shadow:0 0 0 3px rgba(116,70,168,.14)!important;outline:none
+}
+#talk .panel .btn{
+ background:linear-gradient(110deg,#3b175f,#67369a)!important;color:#fff!important;
+ border:1px solid #51277e;box-shadow:0 7px 17px rgba(59,23,95,.2)
+}
+#talk .panel .btn:hover{background:linear-gradient(110deg,#2d104d,#54277f)!important;box-shadow:0 10px 22px rgba(59,23,95,.25)}
+#talk .form-note{color:#51445f!important}
+#talk .status-note{
+ background:#f3edf9!important;border:1px solid #dfd0ed!important;
+ border-right:4px solid #70449a!important;color:#40334d!important
+}
+#talk .status-note strong{color:#32145f!important}
+#talk .plan-launch{
+ background:linear-gradient(110deg,#f1e8f8,#fff)!important;
+ border:1px solid #d9c5eb!important;color:#32145f!important
+}
+#talk .plan-launch strong{color:#32145f!important}
+#talk .plan-launch small{color:#51445f!important}
+#talk .plan-launch .plus{background:#e5d6f1!important;color:#48206f!important}
+#talk .plan-item{background:#fff!important;border:1px solid #e5d9ef!important}
+#talk .plan-item h4{color:#32145f!important}
+#talk .plan-item p,#talk .plan-item li{color:#40334d!important}
+#talk .plan-item li::marker{color:#70449a}
+@media(hover:hover){#talk .panel:hover{border-color:#cdb6e2}}
 </style></head>
 <body>
 <header><div class="wrap nav"><a class="logo" href="index.html">خط سمپاد</a><nav aria-label="منوی اصلی"><a href="index.html">خانه</a><a href="exams.html">آزمون‌ها</a><a href="resources.html">جزوه‌ها</a><a href="videos.html">ویدیوها</a><a href="report.html">کارنامه</a><a href="advice.html">مشاوره</a><a href="about.html">درباره ما</a><a href="contact.html">تماس</a><a href="login.html">ورود / ثبت‌نام</a></nav></div></header>
@@ -137,7 +184,7 @@ body{color:#241632}
 <main class="wrap">
 <div class="section-title"><span class="kicker">انتخاب بخش</span><h2>از کجا شروع می‌کنی؟</h2><p>یکی از دو بخش زیر را انتخاب کن.</p></div>
 <div class="main-tabs" role="tablist" aria-label="بخش‌های مشاوره">
-<button class="tab-card active" type="button" data-view="talk" role="tab" aria-selected="true"><span class="tab-icon">✉</span><span><h3>صحبت با مشاور</h3><p>ارسال پرسش و درخواست برنامه‌ریزی</p></span><span class="tab-arrow">←</span></button>
+<button class="tab-card active" type="button" data-view="talk" role="tab" aria-selected="true"><span class="tab-icon">✉</span><span><h3>مشاوره تحصیلی</h3><p>ارسال پرسش و درخواست برنامه‌ریزی</p></span><span class="tab-arrow">←</span></button>
 <a class="tab-card" href="advice-library.html"><span class="tab-icon">▤</span><span><h3>مطالب مشاوره</h3><p>ورود به کتابخانهٔ مطالب و راهنماهای آموزشی</p></span><span class="tab-arrow">←</span></a>
 </div>
 <section class="view active" id="talk" role="tabpanel">
