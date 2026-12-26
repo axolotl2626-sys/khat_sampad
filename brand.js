@@ -93,3 +93,6 @@ button:disabled,.btn[aria-disabled=true],input:disabled{opacity:.68;cursor:not-a
 @media(max-width:600px){body{font-size:16px}main :is(p,li){font-size:1rem;line-height:2.05!important}main :is(h1,h2){line-height:1.55}}
 @media(prefers-contrast:more){main :is(p,li,label,small,.muted,.subtitle,.description){color:#172536!important}main :is(input,textarea,select){border-color:#526477}}
 `;document.head.appendChild(s)})();
+
+/* Heading spacing correction — keep Persian titles naturally connected */
+(()=>{if(document.getElementById('khat-heading-spacing-fix'))return;const s=document.createElement('style');s.id='khat-heading-spacing-fix';s.textContent='h1,h2,h3,h4,h5,h6,main h1,main h2,main h3,main h4,main h5,main h6,.hero h1,.hero h2,.section-title,.page-title,.card h2,.card h3,.feature h2,.feature h3,header .brand-name,header nav a{letter-spacing:normal!important;word-spacing:normal!important;font-kerning:normal;font-variant-ligatures:normal}h1,h2,h3,h4,h5,h6{text-wrap:pretty}';document.head.appendChild(s)})();
