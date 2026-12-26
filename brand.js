@@ -25,3 +25,39 @@ footer{background:linear-gradient(110deg,#071b30,#0a3152);color:#d8e2ed}
 @media(max-width:700px){.hero{overflow:hidden}.hero h1{line-height:1.45}.card,.feature-card,.resource-card,.exam-card,.video-card,.subject-card{border-radius:15px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 `;document.head.appendChild(s);})();
+
+
+/* Distinct visual icons + unified Contact entry */
+(()=>{const run=()=>{
+ document.querySelectorAll('a[href="contact.html"]').forEach(a=>{a.textContent='ارتباط با ما';a.setAttribute('aria-label','ارتباط با ما')});
+ const paths={
+ 'مرکز آزمون':'<path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h5M8 16h8"/><path d="m15 11 2 2 4-5"/>',
+ 'آزمون جامع':'<path d="M5 3h14v18H5z"/><path d="M8 7h8M8 11h3m3 0h2M8 16h8"/>',
+ 'آزمون تک‌درس':'<circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/>',
+ 'کتابخانه جزوه‌ها':'<path d="M4 5a2 2 0 0 1 2-2h13v17H6a2 2 0 0 1-2-2z"/><path d="M4 6h12M8 10h7m-7 4h7"/>',
+ 'ویدیوهای آموزشی':'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/>',
+ 'کارنامه و پیشرفت':'<path d="M4 19V5m0 14h17"/><path d="m7 15 4-4 3 2 5-7"/>',
+ 'زیست‌شناسی':'<path d="M19 4C9 4 4 9 5 17c7 3 14-2 14-13Z"/><path d="M5 19c3-5 6-8 11-11"/>',
+ 'ریاضی':'<path d="M5 5h14v14H5z"/><path d="m8 15 3-6 5 6M8 12h8"/>',
+ 'فیزیک':'<circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="4" ry="9" transform="rotate(45 12 12)"/>',
+ 'شیمی':'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M8 15h8"/>',
+ 'زبان انگلیسی':'<path d="M4 5h16M12 5c0 7-3 11-7 14m4-8c2 3 5 5 9 7"/>',
+ 'عربی':'<path d="M4 7h16M7 4v6m10-6v6M5 13h14M7 17h10"/>',
+ 'ادبیات':'<path d="M5 4h14v16H5z"/><path d="M8 8h8m-8 4h8m-8 4h5"/>',
+ 'هندسه':'<path d="m12 3 9 17H3z"/><path d="M12 3v17M3 20h18"/>',
+ 'حساب':'<path d="M5 5h14v14H5z"/><path d="M8 12h8M12 8v8"/>',
+ 'درباره خط سمپاد':'<path d="M4 19V5m0 14h16"/><path d="M7 15c2-7 8-7 10-2m-5-9v4m-2-2h4"/>',
+ 'ارتباط با ما':'<path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>'
+ };
+ const colors=['violet','blue','teal','gold','rose','indigo','cyan'];
+ document.querySelectorAll('main .grid article.card,main .grid article:not(.feature),main .subject-grid article').forEach((card,i)=>{
+  if(card.querySelector('.khat-card-icon'))return;
+  const title=card.querySelector('h2,h3,h4');if(!title)return;
+  const label=title.textContent.trim();let path=paths[label];
+  if(!path){const key=Object.keys(paths).find(k=>label.includes(k));if(key)path=paths[key]}
+  if(!path)return;
+  const box=document.createElement('div');box.className='khat-card-icon '+colors[i%colors.length];box.setAttribute('aria-hidden','true');
+  box.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+path+'</svg>';
+  card.insertBefore(box,title);
+ });
+};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();})();
