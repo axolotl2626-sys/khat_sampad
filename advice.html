@@ -111,6 +111,25 @@ body{color:#30213f}
 .status-note strong{color:#32145f}
 .plan-launch strong{color:#32145f}
 .plan-launch small{color:#665675}
+</style><style id="advice-strong-readable-text">
+/* Strong contrast for all Persian copy in the violet advice interface */
+:root{--ink:#241632;--muted:#51445f;--n:#32145f}
+body{color:#241632}
+.section-title h2,.panel h3,.tab-card h3,.plan-item h4,.article h3{color:#32145f!important}
+.section-title p,.tab-card p,.panel-head p,.form-note,.plan-launch small,.plan-item p,.article p{color:#40334d!important}
+.field label{color:#30213f!important}
+.field input,.field select,.field textarea{color:#241632!important;background:#fff}
+.field input::placeholder,.field textarea::placeholder{color:#62536e!important;opacity:1}
+.kicker{color:#51277e!important}
+.hero p,.article-intro p{color:#f5effa!important}
+.eyebrow{color:#f7efff!important}
+.day,.tag{color:#48206f!important}
+.open-label{color:#48206f!important}
+.status-note{color:#40334d!important}
+.status-note strong{color:#32145f!important}
+.plan-launch strong{color:#32145f!important}
+.plan-launch small{color:#51445f!important}
+.tab-arrow{color:#48206f!important}
 </style></head>
 <body>
 <header><div class="wrap nav"><a class="logo" href="index.html">خط سمپاد</a><nav aria-label="منوی اصلی"><a href="index.html">خانه</a><a href="exams.html">آزمون‌ها</a><a href="resources.html">جزوه‌ها</a><a href="videos.html">ویدیوها</a><a href="report.html">کارنامه</a><a href="advice.html">مشاوره</a><a href="about.html">درباره ما</a><a href="contact.html">تماس</a><a href="login.html">ورود / ثبت‌نام</a></nav></div></header>
@@ -119,7 +138,7 @@ body{color:#30213f}
 <div class="section-title"><span class="kicker">انتخاب بخش</span><h2>از کجا شروع می‌کنی؟</h2><p>یکی از دو بخش زیر را انتخاب کن.</p></div>
 <div class="main-tabs" role="tablist" aria-label="بخش‌های مشاوره">
 <button class="tab-card active" type="button" data-view="talk" role="tab" aria-selected="true"><span class="tab-icon">✉</span><span><h3>صحبت با مشاور</h3><p>ارسال پرسش و درخواست برنامه‌ریزی</p></span><span class="tab-arrow">←</span></button>
-<button class="tab-card" type="button" data-view="articles" role="tab" aria-selected="false"><span class="tab-icon">▤</span><span><h3>مطالب مشاورین</h3><p>راهنماهای آموزشی و تکنیک‌های مطالعه</p></span><span class="tab-arrow">←</span></button>
+<a class="tab-card" href="advice-library.html"><span class="tab-icon">▤</span><span><h3>مطالب مشاوره</h3><p>ورود به کتابخانهٔ مطالب و راهنماهای آموزشی</p></span><span class="tab-arrow">←</span></a>
 </div>
 <section class="view active" id="talk" role="tabpanel">
 <div class="contact-grid">
@@ -143,7 +162,7 @@ body{color:#30213f}
 <div class="status-note"><strong>توجه:</strong> فرم‌های این صفحه هنوز به سامانهٔ دریافت پیام متصل نیستند؛ بنابراین فعلاً پیام یا درخواست واقعی ارسال نمی‌کنند.</div>
 </section>
 <section class="view" id="articles" role="tabpanel">
-<div class="article-intro"><h3>کتابخانهٔ مطالب مشاورین</h3><p>راهنماهای کاربردی را به‌ترتیب مطالعه کن. هر مطلب شامل توضیح روش، شیوهٔ اجرا و نکته‌های عملی است.</p></div>
+<div class="article-intro"><h3>کتابخانهٔ مطالب مشاوره</h3><p>راهنماهای کاربردی را به‌ترتیب مطالعه کن. هر مطلب شامل توضیح روش، شیوهٔ اجرا و نکته‌های عملی است.</p></div>
 <div class="article-grid"><a class="article-link" href="advice-article-01.html" target="_self"><article class="article"><span class="day">روز اول · شروع اصولی</span><h3>چطور یک برنامهٔ مطالعاتی قابل اجرا بسازیم؟</h3><p>برنامهٔ مؤثر، فهرستی از ساعت‌های طولانی مطالعه نیست؛ نقشه‌ای روشن از کارهای مشخص و قابل انجام است.</p><div class="tag-row"><span class="tag">برنامه‌ریزی</span><span class="tag">هدف‌گذاری</span></div><span class="open-label">مشاهدهٔ صفحهٔ کامل ←</span></article></a>
 <a class="article-link" href="advice-article-02.html" target="_self"><article class="article"><span class="day">روز دوم · مدیریت زمان</span><h3>تکنیک پومودورو؛ تمرکز در بازه‌های کوتاه</h3><p>پومودورو مطالعه را به بازه‌های متمرکز و استراحت‌های کوتاه تقسیم می‌کند تا شروع کار و حفظ توجه آسان‌تر شود.</p><div class="tag-row"><span class="tag">پومودورو</span><span class="tag">تمرکز</span></div><span class="open-label">مشاهدهٔ صفحهٔ کامل ←</span></article></a>
 <a class="article-link" href="advice-article-03.html" target="_self"><article class="article"><span class="day">روز سوم · یادگیری عمیق</span><h3>بازیابی فعال؛ به‌جای دوباره‌خوانی، خودت را بسنج</h3><p>یادگیری زمانی محکم‌تر می‌شود که تلاش کنی مطلب را بدون نگاه‌کردن به کتاب به یاد بیاوری.</p><div class="tag-row"><span class="tag">حافظه</span><span class="tag">مرور</span></div><span class="open-label">مشاهدهٔ صفحهٔ کامل ←</span></article></a>
