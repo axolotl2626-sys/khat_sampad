@@ -67,3 +67,29 @@ footer{background:linear-gradient(110deg,#071b30,#0a3152);color:#d8e2ed}
 .khat-card-icon.violet{background:linear-gradient(145deg,#7654c8,#4c35a1)}.khat-card-icon.blue{background:linear-gradient(145deg,#3994df,#1760a8)}.khat-card-icon.teal{background:linear-gradient(145deg,#26b6a4,#087c78)}.khat-card-icon.gold{background:linear-gradient(145deg,#f7c94d,#d58a00)}.khat-card-icon.rose{background:linear-gradient(145deg,#f17d9a,#bd426e)}.khat-card-icon.indigo{background:linear-gradient(145deg,#6577df,#3849a4)}.khat-card-icon.cyan{background:linear-gradient(145deg,#48bdd2,#16879e)}
 .feature-icon{width:74px!important;height:74px!important;border-radius:24px!important;display:grid;place-items:center;box-shadow:0 13px 27px rgba(10,37,64,.18);border:1px solid rgba(255,255,255,.75);position:relative;overflow:hidden}.feature-icon:after{content:"";position:absolute;width:55px;height:55px;right:-24px;top:-26px;border:1px solid currentColor;border-radius:50%;opacity:.25}.feature:nth-child(1) .feature-icon{background:linear-gradient(145deg,#174f80,#0a2540)!important;color:#fff}.feature:nth-child(2) .feature-icon{background:linear-gradient(145deg,#f8d36c,#e6a900)!important;color:#422d00}.feature:nth-child(3) .feature-icon{background:linear-gradient(145deg,#36b6a2,#087c78)!important;color:#fff}.feature:nth-child(4) .feature-icon{background:linear-gradient(145deg,#8c75df,#5741ae)!important;color:#fff}.feature:nth-child(5) .feature-icon{background:linear-gradient(145deg,#e77f9b,#ad3d69)!important;color:#fff}.feature-icon svg{width:35px!important;height:35px!important;stroke-width:1.9!important;filter:drop-shadow(0 3px 4px rgba(0,0,0,.2));position:relative;z-index:1}@media(max-width:600px){.khat-card-icon{width:52px;height:52px;border-radius:16px}.feature-icon{width:58px!important;height:58px!important}}
 `;document.head.appendChild(s)})();
+
+/* Readability and contrast pass — shared across pages */
+(()=>{if(document.getElementById('khat-readability-pass'))return;const s=document.createElement('style');s.id='khat-readability-pass';s.textContent=`
+:root{--khat-text:#1d2b3b;--khat-text-soft:#405168;--khat-muted:#596b80;--khat-border:#d8e1eb;--khat-focus:#b77d00}
+html{font-size:16px;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+body{font-size:16px;line-height:1.95;color:var(--khat-text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main :is(p,li,label,dd,dt,figcaption,blockquote){color:var(--khat-text-soft)!important;line-height:2!important}
+main :is(small,.muted,.subtitle,.description,.hint,.meta,.eyebrow,.helper-text,.form-hint){color:var(--khat-muted)!important}
+main :is(p,li){font-size:1rem}
+main :is(label,legend){font-weight:700;color:#26384d!important}
+main :is(input,textarea,select){font:inherit;color:#1d2b3b;background-color:#fff;border:1px solid #aebdcd;min-height:44px}
+main :is(input,textarea,select)::placeholder{color:#66778a;opacity:1}
+main :is(input,textarea,select):focus-visible,main button:focus-visible,main a:focus-visible,header a:focus-visible,footer a:focus-visible{outline:3px solid #bd8500!important;outline-offset:3px!important;box-shadow:0 0 0 3px rgba(245,179,1,.2)}
+main :is(.card,.feature-card,.resource-card,.exam-card,.video-card,.stat-card,.dashboard-card,.subject-card,.question-card,.content-card,.info-card,.service-card,.link-card){background-color:#fff}
+main :is(.card,.feature-card,.resource-card,.exam-card,.video-card,.subject-card) :is(h2,h3,h4){color:#172b43}
+main :is(.card,.feature-card,.resource-card,.exam-card,.video-card,.subject-card) :is(p,li,small){color:#405168!important}
+main .hero :is(h1,h2,h3,p,li,small,.eyebrow){color:#fff!important}
+main .hero :is(.muted,.subtitle,.description){color:#edf3fa!important}
+header nav a{color:#f4f7fb}
+header nav a:hover,header nav a:focus-visible{color:#ffd45a}
+footer :is(p,li,a,small){color:#e5edf6}
+button,.btn,input[type=submit],input[type=button]{font:inherit;font-weight:700}
+button:disabled,.btn[aria-disabled=true],input:disabled{opacity:.68;cursor:not-allowed}
+@media(max-width:600px){body{font-size:16px}main :is(p,li){font-size:1rem;line-height:2.05!important}main :is(h1,h2){line-height:1.55}}
+@media(prefers-contrast:more){main :is(p,li,label,small,.muted,.subtitle,.description){color:#172536!important}main :is(input,textarea,select){border-color:#526477}}
+`;document.head.appendChild(s)})();
