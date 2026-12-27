@@ -11,7 +11,7 @@ footer{background:var(--n);color:#c3d0df;padding:20px 0;font-size:.85rem}
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html">خط سمپاد</a><nav><a href="index.html">خانه</a><a href="exams.html">آزمون‌ها</a><a href="resources.html">جزوه‌ها</a><a href="report.html">کارنامه</a></nav><a class="login" href="login.html">ورود / ثبت‌نام</a></div></header>
 <main class="wrap">
-<section class="welcome"><small>پنل اختصاصی دانش‌آموز</small><h1>به مسیر پیشرفت خوش آمدی!</h1><p>از اینجا می‌توانی به بخش‌های آموزشی خط سمپاد دسترسی داشته باشی و مسیر مطالعه‌ات را پیگیری کنی.</p></section>
+<section class="welcome"><small>پنل اختصاصی دانش‌آموز</small><h1 id="welcomeTitle">در حال بررسی حساب کاربری…</h1><p id="accountIdentity">لطفاً کمی صبر کن.</p><button id="logoutBtn" type="button" style="margin-top:16px;border:1px solid #ffffff70;background:#ffffff12;color:white;border-radius:10px;padding:8px 14px;font:inherit;font-weight:800;cursor:pointer">خروج از حساب</button></section>
 <div class="section-title"><h2>نمای کلی پنل</h2><span>نسخه نمایشی طراحی پنل</span></div>
 <section class="stats"><article class="stat"><span class="stat-label">آزمون‌های انجام‌شده</span><strong>—</strong><em>پس از فعال‌شدن حساب نمایش داده می‌شود</em></article><article class="stat"><span class="stat-label">میانگین عملکرد</span><strong>—</strong><em>هنوز داده‌ای ثبت نشده است</em></article><article class="stat"><span class="stat-label">وضعیت برنامه</span><strong>آماده شروع</strong><em>قدم اول را بردار</em></article></section>
 <div class="section-title"><h2>دسترسی سریع</h2><span>بخش‌های اصلی سایت</span></div>
@@ -20,5 +20,12 @@ footer{background:var(--n);color:#c3d0df;padding:20px 0;font-size:.85rem}
 <article class="panel-card"><div class="icon">▧</div><h3>جزوه‌ها</h3><p>منابع آموزشی را بر اساس درس پیدا کن.</p><a href="resources.html">رفتن به کتابخانه ←</a></article>
 <article class="panel-card"><div class="icon">▥</div><h3>کارنامه</h3><p>بخش مشاهده و ثبت نتایج آزمون.</p><a href="report.html">مشاهده کارنامه ←</a></article>
 </section>
-<div class="notice">توجه: این صفحه در حال حاضر پیش‌نمایش ظاهری پنل است. ورود واقعی، ذخیره اطلاعات و نمایش نتایج پس از راه‌اندازی سامانه احراز هویت و پایگاه داده فعال می‌شود.</div>
-</main><footer><div class="wrap">© خط سمپاد — مسیر پیشرفت، با علم تو ساخته می‌شود.</div></footer><script src="brand.js?v=20261227-fullbleed-5"></script></body></html>
+<div class="notice" id="accountNotice">حساب کاربری از طریق Firebase Authentication بررسی می‌شود.</div>
+</main><footer><div class="wrap">© خط سمپاد — مسیر پیشرفت، با علم تو ساخته می‌شود.</div></footer><script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const app=initializeApp({apiKey:"AIzaSyBEaWuU_7XmUy-WJiSj6yyOYA8Ddr9n9Ko",authDomain:"khat-sampad.firebaseapp.com",projectId:"khat-sampad",storageBucket:"khat-sampad.firebasestorage.app",messagingSenderId:"818372674061",appId:"1:818372674061:web:d5bc799d0377454c160b44"});
+const auth=getAuth(app);
+onAuthStateChanged(auth,user=>{if(!user){location.replace("login.html");return;}document.getElementById("welcomeTitle").textContent="خوش آمدی، "+(user.displayName||"دانش‌آموز")+"!";document.getElementById("accountIdentity").textContent=user.email||user.phoneNumber||"حساب تأییدشده";document.getElementById("accountNotice").textContent="ورود شما با موفقیت انجام شده است.";});
+document.getElementById("logoutBtn").addEventListener("click",async()=>{await signOut(auth);location.href="login.html";});
+</script><script src="brand.js?v=20261227-auth-1"></script></body></html>
