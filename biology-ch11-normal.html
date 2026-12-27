@@ -49,7 +49,7 @@ const labels=["۱","۲","۳","۴"];
 const root=document.getElementById("questions");
 questions.forEach((item,i)=>{
  const card=document.createElement("section");card.className="qcard";card.id="q"+i;
- card.innerHTML='<div class="qhead"><span class="num">'+item.n+'</span><div style="flex:1"><div class="qtext">'+item.q+'</div><div class="options">'+item.o.map((v,j)=>'<label class="opt"><input type="radio" name="q'+i+'" value="'+j+'" '+(item.incomplete&&j===3?'disabled':'')+'><span><b>'+labels[j]+' )</b> '+v+'</span></label>').join("")+'</div><div class="result" id="r'+i+'"></div></div></div>';
+ card.innerHTML='<div class="qhead"><span class="num">'+['۱','۲','۳','۴','۵','۶','۷','۸','۹','۱۰','۱۱','۱۲','۱۳','۱۴','۱۵','۱۶','۱۷','۱۸','۱۹','۲۰'][i]+'</span><div style="flex:1"><div class="qtext">'+item.q+'</div><div class="options">'+item.o.map((v,j)=>'<label class="opt"><input type="radio" name="q'+i+'" value="'+j+'" '+(item.incomplete&&j===3?'disabled':'')+'><span><b>'+labels[j]+' )</b> '+v+'</span></label>').join("")+'</div><div class="result" id="r'+i+'"></div></div></div>';
  root.appendChild(card);
 });
 function updateProgress(){const n=questions.filter((_,i)=>document.querySelector('input[name="q'+i+'"]:checked')).length;document.getElementById("progressText").textContent=n+" از ۲۰ سؤال پاسخ داده شده";document.getElementById("progressBar").style.width=(n/20*100)+"%";}
