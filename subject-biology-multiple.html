@@ -11,7 +11,22 @@ header,footer{background:var(--navy);color:#fff}.nav{min-height:72px;display:fle
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap;margin:28px 0 12px}.section-head h2{margin:0;color:var(--navy);font-size:1.25rem}.section-head p{margin:0;color:var(--muted);font-size:.9rem}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:14px 0 42px}.chapter{background:#fff;border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 7px 22px #102b4508;display:flex;flex-direction:column;min-width:0;transition:.18s}.chapter:hover{transform:translateY(-3px);box-shadow:0 13px 28px #102b4515;border-color:#d7c17c}.chapter-top{display:flex;align-items:center;gap:12px}.chapter-icon{width:48px;height:48px;flex:0 0 48px;border-radius:15px;background:#eaf2fa;color:var(--navy);display:grid;place-items:center;font-size:1.2rem;font-weight:900}.chapter h3{margin:0;color:var(--navy);font-size:1.05rem}.chapter p{color:var(--muted);font-size:.91rem;margin:10px 0 16px}.btn{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;background:var(--navy);color:white;padding:9px 14px;border-radius:11px;font-weight:800}.btn.gold{background:var(--gold);color:#302300}.soon{background:#f4f6f8;color:#637286}.note{background:#fff8df;border-right:4px solid var(--gold);border-radius:12px;padding:13px 16px;color:#57471b;margin:10px 0 25px}footer{padding:22px;margin-top:35px}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{align-items:flex-start;padding:20px}.bio-icon{width:64px;height:64px;flex-basis:64px;border-radius:18px}.bio-icon svg{width:42px;height:42px}}
-</style></head><body>
+</style><style>
+/* هویت رنگی اختصاصی بخش زیست‌شناسی */
+:root{--navy:#14532d;--gold:#22a06b;--green:#15803d;--pale:#f0fdf4;--line:#d7eadc}
+header,footer{background:#14532d!important}
+.hero{background:linear-gradient(125deg,#14532d,#218653)!important}
+.btn,.btn.gold{background:#16834a!important;color:#fff!important}
+.chapter-icon,.icon{background:#dcfce7!important;color:#166534!important}
+.tag,.tag.gold{background:#dcfce7!important;color:#166534!important}
+.section-head h2,.chapter h3,.card h2{color:#14532d}
+.bio-icon{background:linear-gradient(145deg,#dcfce7,#86efac)!important}
+.progress span{background:linear-gradient(90deg,#15803d,#4ade80)!important}
+.num{background:#dcfce7!important;color:#166534!important}
+.opt:has(input:checked){border-color:#22a06b!important;background:#f0fdf4!important}
+.qcard .correct,.result-card{border-color:#86c99b!important}
+</style>
+</head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html">خط <b>سمپاد</b></a><nav><a href="index.html">خانه</a><a href="exams.html">آزمون‌ها</a><a href="resources.html">جزوه‌ها</a><a href="report.html">کارنامه</a><a href="login.html">ورود</a></nav></div></header>
 <main class="wrap">
 <section class="hero"><div class="bio-icon" aria-label="نماد زیست‌شناسی"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 52V29" stroke="#0A2540" stroke-width="4" stroke-linecap="round"/><path d="M32 34C17 35 10 26 12 13c13-2 23 5 20 21Z" fill="#16845D"/><path d="M32 42c15 1 23-8 21-21-13-2-23 5-21 21Z" fill="#36A878"/><path d="M32 32 19 18M32 40l14-14" stroke="#E8FFF2" stroke-width="2.5" stroke-linecap="round"/><path d="M20 53h24" stroke="#0A2540" stroke-width="4" stroke-linecap="round"/></svg></div><div><h1>زیست‌شناسی نهم</h1><p>فصل‌های ۱۱ تا ۱۵ · آزمون‌ها و تمرین‌های هر فصل</p></div></section>
