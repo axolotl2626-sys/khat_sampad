@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ریاضی نهم فصل ۱ مجموعه‌ها (عادی) | خط سمپاد</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--navy:#0a2540;--gold:#f5b301;--ink:#17283d;--muted:#52647a;--line:#e1e8ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f2f5f8;color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+header{background:var(--navy);color:#fff;padding:14px 0}.wrap{width:min(980px,94%);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.logo{font-size:1.2rem;font-weight:900;color:#fff;text-decoration:none}.logo b{color:var(--gold)}.back{color:#fff;text-decoration:none;border:1px solid #ffffff55;padding:6px 12px;border-radius:10px;font-size:.9rem}
+.hero{margin:24px 0 18px;padding:24px;border-radius:22px;background:linear-gradient(125deg,#0a2540,#16466d);color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff25;border-radius:50%;left:-55px;top:-85px;box-shadow:0 0 0 25px #ffffff0b,0 0 0 50px #ffffff08}.eyebrow{color:#ffd45a;font-weight:800;font-size:.88rem}.hero h1{margin:5px 0 8px;font-size:clamp(1.35rem,4vw,2rem);color:#fff}.hero p{margin:0;color:#e4edf6}.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.pill{background:#ffffff18;border:1px solid #ffffff30;border-radius:999px;padding:4px 11px;font-size:.86rem}
+.toolbar{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0}.progress{height:8px;background:#e8edf2;border-radius:99px;overflow:hidden;margin-top:8px;width:min(380px,75vw)}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#0b7650,#6bc69c);transition:width .2s}.muted{color:var(--muted);font-size:.9rem}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px;margin:14px 0;box-shadow:0 5px 18px #102b4508}.qhead{display:flex;gap:10px;align-items:flex-start}.num{flex:0 0 34px;height:34px;border-radius:11px;background:#fff3cb;color:#735100;display:grid;place-items:center;font-weight:900}.qtext{font-weight:700;font-size:1.02rem;margin:2px 0 13px}.options{display:grid;grid-template-columns:1fr 1fr;gap:9px}.opt{display:flex;align-items:center;gap:9px;border:1px solid #dfe6ee;border-radius:12px;padding:10px 12px;cursor:pointer;transition:.15s;background:#fff}.opt:hover{border-color:#b7c8d9;background:#f8fbff}.opt input{accent-color:var(--navy);width:17px;height:17px;flex:0 0 auto}.opt:has(input:checked){border-color:#d6a300;background:#fff9e7}.result{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;font-size:.92rem}.result.show{display:block}.correct{background:#eaf7f0;border-right:4px solid #168653}.wrong{background:#fff0ee;border-right:4px solid #c24d42}.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:24px 0 36px}.btn{border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:800;cursor:pointer}.primary{background:var(--navy);color:#fff}.secondary{background:#fff;border:1px solid var(--line);color:var(--navy)}.score{display:none;background:#fff;border:2px solid #e8c34e;border-radius:18px;padding:20px;text-align:center;margin:20px 0}.score.show{display:block}.score strong{font-size:2rem;color:var(--navy)}.score p{margin:4px 0;color:var(--muted)}
+#timerPill{color:#fff!important;font-weight:900!important;text-shadow:0 1px 2px #123b29!important}
+@media(max-width:620px){.options{grid-template-columns:1fr}.hero{padding:20px}.qcard{padding:14px}.toolbar{align-items:flex-start}.progress{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="logo" href="index.html">خط <b>سمپاد</b></a><a class="back" href="subject-algebra-multiple.html">بازگشت به آزمون‌های حساب ←</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">آزمون تک‌درس ریاضی · سطح عادی</div><h1>ریاضی نهم فصل ۱ مجموعه‌ها (عادی)</h1><p>فصل اول ریاضی نهم · مجموعه‌ها · آزمون چهارگزینه‌ای</p><div class="meta"><span class="pill">تعداد تست: ۲۰</span><span class="pill">زمان: ۲۰ دقیقه</span><span class="pill" id="timerPill">زمان باقی‌مانده: ۲۰:۰۰</span></div></section>
+<div class="toolbar"><div><strong>پیشرفت پاسخ‌گویی</strong><div class="muted" id="progressText">۰ از ۲۰ سؤال پاسخ داده شده</div><div class="progress"><span id="progressBar"></span></div></div><div class="muted">پس از پاسخ به سؤال‌ها، «ثبت و تصحیح» را بزن.</div></div>
+<form id="quiz"><div id="questions"></div><div class="actions"><button class="btn primary" type="submit">ثبت و تصحیح آزمون</button><button class="btn secondary" type="button" id="reset">شروع دوباره</button></div></form>
+<section class="score" id="score" aria-live="polite"></section>
+</main>
+<script>
+const questions=[
+{q:"کدام گزینه یک مجموعه را به‌درستی مشخص می‌کند؟",o:["دانش‌آموزان باهوش کلاس","عددهای طبیعی کوچک‌تر از ۵","کتاب‌های جالب کتابخانه","افراد قدبلند مدرسه"],a:1,e:"عددهای طبیعی کوچک‌تر از ۵ اعضای مشخصی دارند؛ اما واژه‌هایی مانند باهوش و جالب سلیقه‌ای هستند."},
+{q:"کدام گزینه مجموعه اعداد اول کوچک‌تر از ۱۰ است؟",o:["{۱، ۲، ۳، ۵، ۷}","{۲، ۳، ۵، ۷}","{۲، ۴، ۶، ۸}","{۱، ۳، ۵، ۷، ۹}"],a:1,e:"اعداد اول کوچک‌تر از ۱۰ برابر ۲، ۳، ۵ و ۷ هستند؛ عدد ۱ اول نیست."},
+{q:"اگر A={۱، ۲، ۳، ۴، ۵} باشد، کدام گزینه صحیح است؟",o:["۶∈A","۳∉A","۴∈A","۱∉A"],a:2,e:"عدد ۴ یکی از اعضای مجموعه A است."},
+{q:"تعداد اعضای مجموعه A={۲، ۴، ۶، ۸، ۱۰} چند است؟",o:["۴","۵","۶","۱۰"],a:1,e:"این مجموعه پنج عضو متمایز دارد."},
+{q:"اگر A={۱، ۲، ۳} و B={۳، ۴، ۵} باشد، حاصل A∪B کدام است؟",o:["{۳}","{۱، ۲، ۴، ۵}","{۱، ۲، ۳، ۴، ۵}","{۱، ۲، ۳}"],a:2,e:"اجتماع شامل همه اعضای دو مجموعه، بدون تکرار است."},
+{q:"با توجه به سؤال قبل، حاصل A∩B کدام است؟",o:["{۱، ۲}","{۳}","{۴، ۵}","{۱، ۲، ۳، ۴، ۵}"],a:1,e:"عدد ۳ تنها عضو مشترک دو مجموعه است."},
+{q:"اگر A={۱، ۲، ۳، ۴} و B={۳، ۴، ۵} باشد، حاصل A−B چیست؟",o:["{۱، ۲}","{۳، ۴}","{۵}","{۱، ۲، ۵}"],a:0,e:"تفاضل A و B شامل اعضای A است که در B نیستند."},
+{q:"کدام گزینه زیرمجموعه مجموعه A={۱، ۲، ۳، ۴} است؟",o:["{۱، ۵}","{۲، ۳}","{۴، ۶}","{۰، ۱}"],a:1,e:"همه اعضای مجموعه {۲، ۳} در A وجود دارند."},
+{q:"تعداد زیرمجموعه‌های یک مجموعه ۳ عضوی چند است؟",o:["۳","۶","۸","۹"],a:2,e:"تعداد زیرمجموعه‌های مجموعه n عضوی برابر ۲ به توان n است؛ پس ۲³=۸."},
+{q:"اگر مجموعه A دارای ۴ عضو باشد، تعداد زیرمجموعه‌های آن چند است؟",o:["۸","۱۲","۱۶","۲۰"],a:2,e:"۲ به توان ۴ برابر ۱۶ است."},
+{q:"اگر A={۱، ۲، ۳، ۴، ۵} و B={۲، ۴} باشد، کدام گزینه درست است؟",o:["A⊂B","B⊂A","A=B","B∩A=∅"],a:1,e:"تمام اعضای B در A وجود دارند؛ بنابراین B زیرمجموعه A است."},
+{q:"اشتراک هر مجموعه با مجموعه تهی برابر است با:",o:["خود مجموعه","مجموعه مرجع","مجموعه تهی","مجموعه اعداد طبیعی"],a:2,e:"مجموعه تهی هیچ عضوی ندارد؛ پس عضو مشترکی با هیچ مجموعه‌ای ندارد."},
+{q:"اگر A={۱، ۳، ۵، ۷} و B={۲، ۴، ۶، ۸} باشد، A∩B کدام است؟",o:["{۱، ۲}","{۴، ۵}","∅","{۱، ۲، ۳، ۴، ۵، ۶، ۷، ۸}"],a:2,e:"دو مجموعه هیچ عضو مشترکی ندارند؛ اشتراک آن‌ها تهی است."},
+{q:"کدام گزینه درباره مجموعه تهی صحیح است؟",o:["هیچ زیرمجموعه‌ای ندارد.","فقط یک عضو دارد.","زیرمجموعه هر مجموعه‌ای است.","با هر مجموعه‌ای برابر است."],a:2,e:"مجموعه تهی زیرمجموعه هر مجموعه‌ای است."},
+{q:"اگر A={۱، ۲، ۳} و B={۱، ۲، ۳} باشد، کدام رابطه برقرار است؟",o:["A∩B=∅","A=B","A⊂B نیست.","A∪B=∅"],a:1,e:"دو مجموعه‌ای که دقیقاً اعضای یکسان دارند، برابرند."},
+{q:"مجموعه اعداد طبیعی زوج کوچک‌تر از ۱۰ کدام است؟",o:["{۰، ۲، ۴، ۶، ۸}","{۲، ۴، ۶، ۸}","{۱، ۳، ۵، ۷، ۹}","{۲، ۴، ۶، ۸، ۱۰}"],a:1,e:"اعداد طبیعی زوج کوچک‌تر از ۱۰ عبارت‌اند از ۲، ۴، ۶ و ۸."},
+{q:"اگر A={۱، ۲، ۳، ۴، ۵، ۶} و B={۲، ۴، ۶} باشد، حاصل A−B چیست؟",o:["{۲، ۴، ۶}","{۱، ۳، ۵}","{۱، ۲، ۳}","{۴، ۵، ۶}"],a:1,e:"اعضای A که در B نیستند، ۱ و ۳ و ۵ هستند."},
+{q:"اگر n(A)=۳ و n(B)=۴ و A و B اشتراک نداشته باشند، تعداد اعضای A∪B چند است؟",o:["۱","۴","۷","۱۲"],a:2,e:"چون اشتراک تهی است، تعداد اعضای اجتماع برابر ۳+۴=۷ است."},
+{q:"اگر A={۱، ۲، ۳، ۴} و B={۳، ۴، ۵، ۶} باشد، تعداد اعضای A∪B چند است؟",o:["۲","۴","۶","۸"],a:2,e:"اجتماع برابر {۱، ۲، ۳، ۴، ۵، ۶} و دارای ۶ عضو است."},
+{q:"اگر A={۱، ۲، ۳، ۴، ۵} و B={۲، ۳، ۴} باشد، کدام عبارت صحیح است؟",o:["A∩B={۱، ۵}","A−B={۱، ۵}","B−A={۱، ۵}","A∪B={۱، ۲، ۳}"],a:1,e:"با حذف اعضای B از A، دو عضو ۱ و ۵ باقی می‌مانند."}
+];
+const fa=["۱","۲","۳","۴","۵","۶","۷","۸","۹","۱۰","۱۱","۱۲","۱۳","۱۴","۱۵","۱۶","۱۷","۱۸","۱۹","۲۰"],labels=["۱","۲","۳","۴"];
+const root=document.getElementById("questions");
+questions.forEach((item,i)=>{const card=document.createElement("section");card.className="qcard";card.innerHTML='<div class="qhead"><span class="num">'+fa[i]+'</span><div style="flex:1"><div class="qtext">'+item.q+'</div><div class="options">'+item.o.map((v,j)=>'<label class="opt"><input type="radio" name="q'+i+'" value="'+j+'"><span><b>'+labels[j]+' )</b> '+v+'</span></label>').join("")+'</div><div class="result" id="r'+i+'"></div></div></div>';root.appendChild(card);});
+function updateProgress(){const n=questions.filter((_,i)=>document.querySelector('input[name="q'+i+'"]:checked')).length;document.getElementById("progressText").textContent=n+" از ۲۰ سؤال پاسخ داده شده";document.getElementById("progressBar").style.width=(n/20*100)+"%";}
+document.getElementById("quiz").addEventListener("change",updateProgress);
+let remainingSeconds=20*60,submitted=false,timerInterval;
+function paintTimer(){const m=String(Math.floor(remainingSeconds/60)).padStart(2,"0"),s=String(remainingSeconds%60).padStart(2,"0");document.getElementById("timerPill").textContent="زمان باقی‌مانده: "+m+":"+s;}
+function startTimer(){clearInterval(timerInterval);timerInterval=setInterval(()=>{if(remainingSeconds>0){remainingSeconds--;paintTimer();}else{clearInterval(timerInterval);if(!submitted){alert("زمان آزمون به پایان رسید؛ پاسخ‌ها ثبت و تصحیح می‌شوند.");document.getElementById("quiz").requestSubmit();}}},1000);}
+document.getElementById("quiz").addEventListener("submit",e=>{e.preventDefault();if(submitted)return;submitted=true;clearInterval(timerInterval);let score=0,answered=0;questions.forEach((item,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked'),box=document.getElementById("r"+i),ok=chosen&&Number(chosen.value)===item.a;if(chosen)answered++;if(ok)score++;box.className="result show "+(ok?"correct":"wrong");box.innerHTML=(ok?"✓ پاسخ درست":"✗ "+(chosen?"پاسخ نادرست":"بدون پاسخ"))+" · پاسخ صحیح: "+labels[item.a]+" — "+item.o[item.a]+"<br>"+item.e;document.querySelectorAll('input[name="q'+i+'"]').forEach(x=>x.disabled=true);});document.getElementById("timerPill").textContent="آزمون پایان یافت";const pct=Math.round(score/20*100),elapsed=20*60-remainingSeconds,record={id:Date.now(),title:"ریاضی نهم فصل ۱ مجموعه‌ها (عادی)",date:new Date().toLocaleString("fa-IR"),percent:pct,correct:score,wrong:answered-score,answered,unanswered:20-answered,total:20,duration:Math.floor(elapsed/60)+" دقیقه و "+(elapsed%60)+" ثانیه"};try{const key="khatSampadExamResults",list=JSON.parse(localStorage.getItem(key)||"[]");list.unshift(record);localStorage.setItem(key,JSON.stringify(list.slice(0,100)));}catch(err){console.warn("ذخیره نتیجه ممکن نشد",err);}const panel=document.getElementById("score");panel.className="score show";panel.innerHTML="<div>نتیجه آزمون</div><strong>"+score+" از ۲۰</strong><p>"+pct+" درصد پاسخ صحیح</p><p>"+answered+" سؤال پاسخ داده شد · "+(20-answered)+" سؤال بدون پاسخ</p>";panel.scrollIntoView({behavior:"smooth",block:"center"});});
+document.getElementById("reset").addEventListener("click",()=>{submitted=false;remainingSeconds=20*60;paintTimer();document.getElementById("quiz").reset();questions.forEach((_,i)=>{document.getElementById("r"+i).className="result";document.querySelectorAll('input[name="q'+i+'"]').forEach(x=>x.disabled=false);});const panel=document.getElementById("score");panel.className="score";panel.innerHTML="";updateProgress();startTimer();window.scrollTo({top:0,behavior:"smooth"});});
+paintTimer();startTimer();
+</script>
+<script src="brand.js?v=20261228-math-ch1"></script>
+</body></html>
