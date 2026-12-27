@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#123d68"/><stop offset="1" stop-color="#06172d"/></linearGradient><linearGradient id="gold"><stop stop-color="#fff0a3"/><stop offset=".35" stop-color="#f5b301"/><stop offset="1" stop-color="#b87500"/></linearGradient><linearGradient id="silver"><stop stop-color="#fff"/><stop offset="1" stop-color="#9eabbc"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<rect width="640" height="640" rx="48" fill="#06172d"/>
+<circle cx="320" cy="225" r="180" fill="none" stroke="#d99a10" stroke-width="5" opacity=".55"/>
+<path d="M92 205 320 60l228 145-228 73Z" fill="url(#g)" stroke="url(#gold)" stroke-width="9"/>
+<path d="m190 190 130-83 130 83-12 57H202Z" fill="#0b2d50" stroke="url(#gold)" stroke-width="6"/>
+<path d="M320 168c-54-55-115-14-91 35-49 10-49 73 1 81 7 51 65 58 90 18 25 40 83 33 90-18 50-8 50-71 1-81 24-49-37-90-91-35Z" fill="#0a3762" stroke="url(#gold)" stroke-width="10"/>
+<path d="M320 180v124m0-85c-27-31-54-29-69-7m69 37c25-29 52-28 68-6m-68 31c-22-20-43-19-58-4m58 4c22-20 43-19 58-4" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+<path d="M105 330q105-55 215 18 110-73 215-18v85q-105-48-215 29-110-77-215-29Z" fill="url(#g)" stroke="url(#gold)" stroke-width="9"/>
+<path d="M320 349v95M112 350q104-42 208 22m208-22q-104-42-208 22" fill="none" stroke="#f8d66b" stroke-width="5"/>
+<path d="M50 450h540l28 35-28 35H50l-28-35Z" fill="url(#g)" stroke="url(#gold)" stroke-width="8"/>
+<text x="320" y="500" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-size="76" font-weight="900" direction="rtl" unicode-bidi="plaintext"><tspan fill="url(#silver)">خط </tspan><tspan fill="url(#gold)">سمپاد</tspan></text>
+<text x="320" y="562" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">مسیر پیشرفت با علم تو ساخته می‌شود</text>
+<path d="M215 590h210m-105-10 18 18-18 18-18-18Z" fill="none" stroke="url(#gold)" stroke-width="5"/>
+</svg>
