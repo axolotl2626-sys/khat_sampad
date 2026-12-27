@@ -19,7 +19,7 @@ header{background:var(--navy);color:#fff;padding:14px 0}.wrap{width:min(980px,94
 .meta .pill,#timerPill{color:#fff!important}
 </style>
 <style>
-/* هویت بصری سبز مشترک با قالب آزمون زیست */
+/* هویت رنگی اختصاصی بخش زیست‌شناسی */
 :root{--navy:#14532d;--gold:#22a06b;--green:#15803d;--pale:#f0fdf4;--line:#d7eadc}
 header,footer{background:#14532d!important}
 .hero{background:linear-gradient(125deg,#14532d,#218653)!important}
@@ -35,7 +35,7 @@ header,footer{background:#14532d!important}
 </style>
 </head>
 <body>
-<header><div class="wrap top"><a class="logo" href="index.html">خط <b>سمپاد</b></a><a class="back" href="subject-algebra-multiple.html">بازگشت به فصل‌های ریاضی ←</a></div></header>
+<header><div class="wrap top"><a class="logo" href="index.html">خط <b>سمپاد</b></a><a class="back" href="subject-algebra-multiple.html">بازگشت به فصل‌های زیست ←</a></div></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">آزمون تک‌درس ریاضی · سطح پیشرفته</div><h1>فصل ۱ مجموعه‌ها (پیشرفته)</h1><p>مجموعه‌ها · فصل اول ریاضی نهم · آزمون چهارگزینه‌ای</p><div class="meta"><span class="pill">تعداد تست : ۲۰</span><span class="pill">زمان : ۳۰ دقیقه</span><span class="pill" id="timerPill">زمان باقی‌مانده: ۳۰:۰۰</span></div></section>
 <div class="toolbar"><div><strong>پیشرفت پاسخ‌گویی</strong><div class="muted" id="progressText">۰ از ۲۰ سؤال پاسخ داده شده</div><div class="progress"><span id="progressBar"></span></div></div><div class="muted">پس از پاسخ به سؤال‌ها، «ثبت و تصحیح» را بزن.</div></div>
@@ -61,12 +61,12 @@ document.getElementById("quiz").addEventListener("submit",e=>{
  document.querySelectorAll('input[name="q'+i+'"]').forEach(x=>x.disabled=true);
  });
  clearInterval(timerInterval);document.getElementById("timerPill").textContent="زمان پایان یافت";const pct=Math.round(score/20*100);
- const elapsedSeconds=Math.max(0,30*60-remainingSeconds);
+ const elapsedSeconds=Math.max(0,15*60-remainingSeconds);
  const record={id:Date.now(),title:document.querySelector(".hero h1")?.textContent?.trim()||document.title,date:new Date().toLocaleString("fa-IR"),percent:pct,correct:score,wrong:answered-score,answered,unanswered:questions.length-answered,total:questions.length,duration:Math.floor(elapsedSeconds/60)+" دقیقه و "+(elapsedSeconds%60)+" ثانیه"};
  try{const key="khatSampadExamResults";const list=JSON.parse(localStorage.getItem(key)||"[]");list.unshift(record);localStorage.setItem(key,JSON.stringify(list.slice(0,100)));}catch(err){console.warn("ذخیره نتیجه در این مرورگر ممکن نشد",err);}
  const panel=document.getElementById("score");panel.className="score show";panel.innerHTML="<div>نتیجه آزمون</div><strong>"+score+" از ۲۰</strong><p>"+pct+" درصد پاسخ صحیح</p><p>"+answered+" سؤال پاسخ داده شد · "+(20-answered)+" سؤال بدون پاسخ</p>";panel.scrollIntoView({behavior:"smooth",block:"center"});
 });
 let remainingSeconds=30*60;let submitted=false;let examStartedAt=Date.now();function paintTimer(){const m=String(Math.floor(remainingSeconds/60)).padStart(2,"0");const s=String(remainingSeconds%60).padStart(2,"0");document.getElementById("timerPill").textContent="زمان باقی‌مانده: "+m+":"+s;}let timerInterval=setInterval(()=>{if(remainingSeconds>0){remainingSeconds--;paintTimer();}else{clearInterval(timerInterval);if(!submitted){alert("زمان آزمون به پایان رسید؛ پاسخ‌ها ثبت و تصحیح می‌شوند.");document.getElementById("quiz").requestSubmit();}}},1000);document.getElementById("reset").addEventListener("click",()=>{submitted=false;clearInterval(timerInterval);remainingSeconds=30*60;examStartedAt=Date.now();paintTimer();timerInterval=setInterval(()=>{if(remainingSeconds>0){remainingSeconds--;paintTimer();}else{clearInterval(timerInterval);if(!submitted){alert("زمان آزمون به پایان رسید؛ پاسخ‌ها ثبت و تصحیح می‌شوند.");document.getElementById("quiz").requestSubmit();}}},1000);document.getElementById("quiz").reset();questions.forEach((_,i)=>{document.getElementById("r"+i).className="result";document.querySelectorAll('input[name="q'+i+'"]').forEach(x=>x.disabled=false);});const panel=document.getElementById("score");panel.className="score";panel.innerHTML="";updateProgress();window.scrollTo({top:0,behavior:"smooth"});});
 </script>
-<script src="brand.js?v=20261228-math-exact-biology-layout"></script>
+<script src="brand.js?v=20261227-bio-ordinary-1"></script>
 </body></html>
