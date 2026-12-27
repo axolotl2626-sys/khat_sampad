@@ -115,3 +115,13 @@ main :is(.card,.feature,.feature-card,.resource-card,.exam-card,.video-card,.sub
 main :is(.card,.feature,.feature-card,.resource-card,.exam-card,.video-card,.subject-card) :is(p,small,.description){text-align:right;}
 main .hero :is(h1,h2,h3){text-align:right!important;}
 `;document.head.appendChild(s)})();
+
+
+/* Full-bleed page canvas: background reaches every viewport edge */
+(()=>{if(document.getElementById('khat-full-bleed-canvas'))return;const s=document.createElement('style');s.id='khat-full-bleed-canvas';s.textContent=`
+html,body{width:100%;min-height:100%;margin:0!important;padding:0}
+html{min-height:100%;background:#f3f6fb}
+body{min-height:100vh;min-height:100svh;width:100%;background-color:#f3f6fb;background-image:radial-gradient(ellipse at 92% 5%,rgba(245,179,1,.10),transparent 30%),radial-gradient(ellipse at 5% 90%,rgba(35,104,157,.08),transparent 32%),linear-gradient(180deg,#f8fafd 0%,#f1f5fa 100%);background-repeat:no-repeat;background-size:cover;background-attachment:fixed;overflow-x:hidden}
+body>header,body>footer{width:100%;margin-inline:0!important}
+@media(max-width:700px){body{background-attachment:scroll;background-size:100% 100%}}
+`;document.head.appendChild(s)})();
