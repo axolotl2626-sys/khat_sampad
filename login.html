@@ -36,7 +36,9 @@ import {getAuth,setPersistence,browserLocalPersistence,createUserWithEmailAndPas
 const firebaseConfig={apiKey:"AIzaSyBEaWuU_7XmUy-WJiSj6yyOYA8Ddr9n9Ko",authDomain:"khat-sampad.firebaseapp.com",projectId:"khat-sampad",storageBucket:"khat-sampad.firebasestorage.app",messagingSenderId:"818372674061",appId:"1:818372674061:web:d5bc799d0377454c160b44",measurementId:"G-JX9W0XCTQD"};
 const app=initializeApp(firebaseConfig),auth=getAuth(app);
 auth.languageCode="fa";
-await setPersistence(auth,browserLocalPersistence);
+// Persistence failure must not stop the registration and login controls from initializing.
+try{await setPersistence(auth,browserLocalPersistence);}catch(persistenceError){console.warn("Firebase persistence unavailable; continuing with default persistence:",persistenceError);}
+
 const $=id=>document.getElementById(id);
 let mode="login",channel="email",confirmation=null,recaptcha=null;
 function show(text,type="success"){$("message").textContent=text;$("message").className="message "+type;$("message").style.display="block"}
