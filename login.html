@@ -161,6 +161,22 @@ footer{color:#8b98a6}
 }
 @media(prefers-reduced-motion:reduce){.photo img{transition:none}}
 
+
+/* Contrast and image visibility fixes */
+.visual-title{color:#fff!important;text-shadow:0 2px 12px #0008;line-height:1.85}
+.visual-title b{color:#ffdc70!important;text-shadow:0 2px 10px #0009}
+.visual-sub{color:#f0f5fa!important;text-shadow:0 1px 5px #0006;max-width:460px}
+.visual-kicker{color:#ffe08a!important}
+.visual-points span{color:#fff!important;background:#ffffff18;border-color:#ffffff55;font-weight:700}
+.visual-brand span{color:#f3f7fb!important}
+.photo{background-color:#315d7e;isolation:isolate}
+.photo:nth-child(1){background-image:linear-gradient(135deg,#214d70,#9a7939)}
+.photo:nth-child(2){background-image:linear-gradient(135deg,#315d7e,#b38a3d)}
+.photo:nth-child(3){background-image:linear-gradient(135deg,#174b70,#6e9a9b)}
+.photo img{display:block;z-index:0;opacity:1!important;filter:saturate(1.02) contrast(1.08)!important}
+.photo:after{z-index:1;inset:25% 0 0;background:linear-gradient(transparent 0%,#06182df2 100%)!important}
+.photo span{z-index:2;color:#fff!important;text-shadow:0 2px 8px #000!important;font-weight:900}
+@media(max-width:480px){.visual-title{line-height:1.75}.visual-sub{color:#fff!important}}
 </style></head>
 <body>
 <header><div class="nav"><a class="logo" href="index.html">خط <b>سمپاد</b></a><nav><a href="index.html">بازگشت به خانه ←</a></nav></div></header>
