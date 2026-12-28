@@ -125,3 +125,25 @@ body{min-height:100vh;min-height:100svh;width:100%;background-color:#f3f6fb;back
 body>header,body>footer{width:100%;margin-inline:0!important}
 @media(max-width:700px){body{background-attachment:scroll;background-size:100% 100%}}
 `;document.head.appendChild(s)})();
+
+
+/* One official Khat Sampad mark everywhere; remove the temporary خ placeholder. */
+(()=> {
+ const emblem = '<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="khatOfficialGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2b8"/><stop offset=".52" stop-color="#f5b301"/><stop offset="1" stop-color="#d18a00"/></linearGradient></defs><path d="M12 55Q29 43 48 57Q67 43 84 55V79Q65 69 48 84Q31 69 12 79Z" fill="#0b3156" stroke="url(#khatOfficialGold)" stroke-width="3.5" stroke-linejoin="round"/><path d="M48 58V83M17 57Q32 49 45 60M79 57Q64 49 51 60" fill="none" stroke="url(#khatOfficialGold)" stroke-width="2.4" stroke-linecap="round"/><path d="M48 12C38 5 27 12 29 23C18 27 20 41 31 43C34 53 44 54 48 46C53 54 64 52 66 43C78 41 78 27 67 23C69 12 57 5 48 12Z" fill="#123d63" stroke="url(#khatOfficialGold)" stroke-width="3.2" stroke-linejoin="round"/><path d="M48 16V45M48 27C42 21 37 22 34 27M48 35C55 28 60 29 63 33" fill="none" stroke="url(#khatOfficialGold)" stroke-width="2.5" stroke-linecap="round"/><path d="M9 20L48 5L87 20L48 35Z" fill="#0a2540" stroke="url(#khatOfficialGold)" stroke-width="3.2" stroke-linejoin="round"/><path d="M77 24V39M73 40Q77 46 81 40" fill="none" stroke="url(#khatOfficialGold)" stroke-width="2.6" stroke-linecap="round"/></svg>';
+ const css=document.createElement('style');
+ css.id='khat-official-mark-global';
+ css.textContent='.brand-lockup:before,header .brand-lockup:before{content:none!important;display:none!important}.brand-lockup .khat-emblem{display:grid!important;place-items:center!important;flex:none!important;width:54px;height:54px;border-radius:15px;background:linear-gradient(145deg,#123c65,#06172d);border:1.5px solid #e6ad23;box-shadow:0 4px 13px rgba(0,0,0,.22)}.brand-lockup .khat-emblem svg{width:48px;height:48px;display:block}.khat-official-ai-mark{display:inline-grid!important;place-items:center!important;flex:none!important;width:38px!important;height:38px!important;border-radius:11px!important;background:linear-gradient(145deg,#123c65,#06172d)!important;border:1px solid #e6ad23!important;color:#fff!important;overflow:hidden!important}.khat-official-ai-mark svg{width:31px!important;height:31px!important;display:block!important}@media(max-width:600px){.brand-lockup .khat-emblem{width:45px;height:45px}.brand-lockup .khat-emblem svg{width:41px;height:41px}}';
+ document.head.appendChild(css);
+ const replaceGemini=()=>{
+  const selectors='.gemini-icon,.gemini-logo,.ai-icon,.ai-logo,[data-icon="gemini"],[data-provider="gemini"],[aria-label*="Gemini" i],[title*="Gemini" i],[aria-label*="هوش مصنوعی"],[title*="هوش مصنوعی"]';
+  document.querySelectorAll(selectors).forEach(el=>{
+   if(el.classList.contains('brand-lockup')||el.classList.contains('khat-official-ai-mark'))return;
+   el.classList.add('khat-official-ai-mark');
+   el.removeAttribute('title');
+   el.setAttribute('aria-label','نشان خط سمپاد');
+   el.innerHTML=emblem;
+  });
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',replaceGemini);else replaceGemini();
+ new MutationObserver(replaceGemini).observe(document.documentElement,{childList:true,subtree:true});
+})();
