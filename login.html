@@ -177,7 +177,13 @@ footer{color:#8b98a6}
 .photo:after{z-index:1;inset:25% 0 0;background:linear-gradient(transparent 0%,#06182df2 100%)!important}
 .photo span{z-index:2;color:#fff!important;text-shadow:0 2px 8px #000!important;font-weight:900}
 @media(max-width:480px){.visual-title{line-height:1.75}.visual-sub{color:#fff!important}}
-</style></head>
+</style><style id="photo-visibility-fix">
+.photo-grid{min-height:300px}
+.photo img{display:block!important;visibility:visible!important;width:100%!important;height:100%!important;min-width:100%;min-height:100%;object-fit:cover!important;opacity:1!important;position:absolute;inset:0;z-index:0}
+.photo:after{z-index:1}.photo span{z-index:2}
+@media(max-width:850px){.photo-grid{min-height:221px}.photo,.photo:first-child{min-height:105px}}
+</style>
+</head>
 <body>
 <header><div class="nav"><a class="logo" href="index.html">خط <b>سمپاد</b></a><nav><a href="index.html">بازگشت به خانه ←</a></nav></div></header>
 <main>
@@ -186,10 +192,10 @@ footer{color:#8b98a6}
 <section class="visual-panel" aria-label="تصاویر آموزشی خط سمپاد">
 <div class="visual-heading"><span class="visual-kicker">KHAT SAMPAD · LEARNING SPACE</span><h2 class="visual-title">دانایی، آغاز <b>هر موفقیت</b> است.</h2><p class="visual-sub">با برنامه‌ریزی، تمرین هدفمند و سنجش پیشرفت، قدم‌به‌قدم به هدف‌هایت نزدیک شو.</p><div class="visual-points"><span>✦ آزمون‌های هدفمند</span><span>✦ مسیر رشد شخصی</span><span>✦ یادگیری عمیق</span></div></div>
 <div class="photo-grid">
-<div class="photo"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85" alt="فضای آموزشی" loading="lazy"><span>آینده از یادگیری شروع می‌شود</span></div>
-<div class="photo"><img src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=600&q=85" alt="کتاب و مطالعه" loading="lazy"><span>مطالعهٔ هدفمند</span></div>
-<div class="photo"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=85" alt="آزمایش علمی" loading="lazy"><span>کشف و دانایی</span></div>
-<div class="photo"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=85" alt="یادداشت‌برداری" loading="lazy"><span>برنامه‌ریزی و موفقیت</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85" alt="فضای آموزشی" loading="eager" fetchpriority="high" referrerpolicy="no-referrer"><span>آینده از یادگیری شروع می‌شود</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=85" alt="کتاب و مطالعه" loading="eager" referrerpolicy="no-referrer"><span>مطالعهٔ هدفمند</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=85" alt="آزمایش علمی" loading="eager" referrerpolicy="no-referrer"><span>کشف و دانایی</span></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=85" alt="یادداشت‌برداری" loading="eager" referrerpolicy="no-referrer"><span>برنامه‌ریزی و موفقیت</span></div>
 </div><div class="visual-brand"><div><small>هر روز، یک قدم جلوتر</small><span>مسیر پیشرفت با دانش تو ساخته می‌شود.</span></div><strong>خط سمپاد <b>✦</b></strong></div>
 </section>
 <section class="auth-panel">
