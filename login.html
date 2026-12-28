@@ -41,6 +41,7 @@ const $=id=>document.getElementById(id);
 let mode="login",channel="email",confirmation=null,recaptcha=null;
 function show(text,type="success"){$("message").textContent=text;$("message").className="message "+type;$("message").style.display="block"}
 function clearMessage(){$("message").style.display="none"}
+if(new URLSearchParams(location.search).get("verify")==="required")show("برای ورود به پنل، ابتدا لینک تأیید ارسال‌شده به ایمیلت را باز کن. اگر ایمیل را پیدا نمی‌کنی، پوشه هرزنامه را هم بررسی کن.","error");
 function setMode(next){mode=next;$("loginTab").classList.toggle("active",mode==="login");$("signupTab").classList.toggle("active",mode==="signup");$("nameField").classList.toggle("hidden",mode!=="signup");$("emailSubmit").textContent=mode==="signup"?"ساخت حساب و ارسال ایمیل تأیید":"ورود به حساب";$("password").autocomplete=mode==="signup"?"new-password":"current-password";clearMessage()}
 function setChannel(next){channel=next;$("emailTab").classList.toggle("active",channel==="email");$("phoneTab").classList.toggle("active",channel==="phone");$("emailForm").classList.toggle("hidden",channel!=="email");$("phoneForm").classList.toggle("hidden",channel!=="phone");clearMessage()}
 $("loginTab").addEventListener("click",()=>setMode("login"));$("signupTab").addEventListener("click",()=>setMode("signup"));$("emailTab").addEventListener("click",()=>setChannel("email"));$("phoneTab").addEventListener("click",()=>setChannel("phone"));
