@@ -73,20 +73,108 @@ footer{padding-bottom:26px}
 @media(max-width:800px){main{margin:25px auto 38px}.auth-layout{gap:17px}.visual-panel{min-height:0}.visual-title{font-size:1.25rem}.photo-grid{gap:9px}.photo,.photo:first-child{min-height:112px}.visual-brand{font-size:.76rem}}
 @media(max-width:440px){.nav{min-height:66px}.logo{font-size:1.15rem}.logo:before{width:34px;height:34px;border-radius:11px}.intro p{font-size:.87rem}.card{padding:19px}.photo,.photo:first-child{min-height:88px}}
 
+
+/* Signature visual experience — 2026 */
+:root{--navy:#071b33;--blue:#123f63;--gold:#f2b705;--paper:#f5f7fa}
+body{background:#f4f6f8}
+body:before{width:520px;height:520px;right:-310px;top:170px;border:1px solid #d5a91b24;box-shadow:0 0 0 42px #d5a91b09,0 0 0 92px #d5a91b06}
+body:after{width:420px;height:420px;left:-250px;bottom:-180px;border-color:#174b7020;box-shadow:0 0 0 38px #174b7009,0 0 0 82px #174b7006}
+header{background:#06182c}
+.nav{max-width:1180px;min-height:82px}
+.logo:before{content:"خ";width:43px;height:43px;border-radius:14px;font-size:1.5rem}
+main{width:min(1180px,94%);margin:42px auto 62px}
+.intro{text-align:right;max-width:1110px;margin:0 auto 30px;padding:0 5px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 15px;background:#fff8e4;color:#886100;border-color:#f1d98b}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#e5ad00;box-shadow:0 0 0 4px #f5b30122}
+.intro h1{font-size:clamp(2rem,4vw,3rem);font-weight:900;line-height:1.45;margin:12px 0 4px;color:#071b33}
+.intro h1 em{font-style:normal;color:#b78400;position:relative}
+.intro h1 em:after{content:"";position:absolute;right:0;left:0;bottom:1px;height:7px;background:#f5b3012b;border-radius:9px;z-index:-1}
+.intro p{font-size:1rem;color:#63758a}
+.auth-layout{max-width:1110px;grid-template-columns:minmax(0,1.08fr) minmax(360px,.82fr);gap:24px;align-items:stretch}
+.visual-panel{min-height:660px;padding:34px;border-radius:30px;background:linear-gradient(145deg,#06172b 0%,#0b2b49 52%,#174b70 100%);box-shadow:0 28px 75px #08213b28;overflow:hidden}
+.visual-panel:before{width:330px;height:330px;left:-100px;top:-115px;background:radial-gradient(circle,#f5b30130,transparent 68%);filter:none}
+.visual-panel:after{width:210px;height:210px;right:auto;left:30px;top:auto;bottom:80px;border:1px solid #ffffff12;border-radius:50%;transform:none;box-shadow:0 0 0 24px #ffffff06,0 0 0 50px #ffffff04}
+.visual-heading{position:relative;z-index:2}
+.visual-kicker{display:inline-block;color:#f4c84f;font-size:.68rem;letter-spacing:2px;font-weight:800;direction:ltr}
+.visual-title{max-width:440px;font-size:clamp(1.7rem,3vw,2.25rem);line-height:1.65;margin:10px 0 3px}
+.visual-title b{color:#ffd66b}
+.visual-sub{max-width:430px;color:#d4e0ea;font-size:.94rem;line-height:2.1;margin:7px 0 15px}
+.visual-points{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.visual-points span{padding:5px 11px;border:1px solid #ffffff27;border-radius:30px;background:#ffffff0b;color:#e9f0f6;font-size:.76rem}
+.photo-grid{grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:145px 145px;gap:11px;min-height:301px}
+.photo,.photo:first-child{grid-column:auto;min-height:0;border-radius:17px}
+.photo:first-child{grid-column:span 2;grid-row:span 2}
+.photo:nth-child(2){grid-column:3;grid-row:1}
+.photo:nth-child(3){grid-column:3;grid-row:2}
+.photo:nth-child(4){display:none}
+.photo img{opacity:.91;filter:saturate(.82) contrast(1.04);transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s}
+.photo:hover img{transform:scale(1.08);filter:saturate(1.05) contrast(1.04)}
+.photo:after{inset:30% 0 0;background:linear-gradient(transparent,#06182df2)}
+.photo span{font-size:.82rem;right:12px;bottom:11px}
+.visual-brand{position:relative;z-index:2;margin-top:18px;padding-top:16px;align-items:center}
+.visual-brand div{display:flex;flex-direction:column;gap:1px}
+.visual-brand small{color:#f4c84f;font-size:.7rem;font-weight:800}
+.visual-brand span{color:#d8e3ec;font-size:.8rem}
+.visual-brand strong{font-size:1.05rem;white-space:nowrap}
+.visual-brand strong b{color:#f5c13a}
+.auth-panel{align-self:center}
+.auth-tabs{padding:6px;border-radius:15px;background:#e8edf2;margin-bottom:13px}
+.auth-tab{min-height:44px;font-size:.94rem}
+.card{padding:clamp(25px,3vw,36px);border-radius:27px;box-shadow:0 22px 65px #0a27431a;border:1px solid #e6ebf0}
+.card:before{right:32px;left:32px;height:5px}
+.card-head h2{font-size:1.5rem}
+.card-head p{font-size:.91rem;line-height:1.9}
+.field label{font-size:.88rem}
+.field input{min-height:54px;padding:13px 15px;background:#f7f9fb;border-color:#e1e7ed;border-radius:14px;font-size:16px}
+.submit{min-height:55px;border-radius:14px;font-size:1rem;letter-spacing:-.2px}
+.secure{font-size:.79rem}
+footer{color:#8b98a6}
+@media(max-width:850px){
+ main{margin:27px auto 42px}
+ .intro{text-align:center;margin-bottom:20px}
+ .auth-layout{grid-template-columns:1fr;gap:17px}
+ .auth-panel{order:-1;align-self:stretch}
+ .visual-panel{min-height:0;padding:24px}
+ .visual-title{font-size:1.65rem}
+ .photo-grid{grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:105px 105px;min-height:221px}
+ .photo:first-child{grid-column:span 2;grid-row:span 2}
+ .photo:nth-child(2){grid-column:3;grid-row:1}
+ .photo:nth-child(3){grid-column:3;grid-row:2}
+ .photo:nth-child(4){display:none}
+}
+@media(max-width:480px){
+ .intro h1{font-size:1.85rem}
+ .intro p{font-size:.87rem}
+ .visual-panel{padding:19px;border-radius:23px}
+ .visual-title{font-size:1.38rem}
+ .visual-sub{font-size:.85rem}
+ .visual-points{gap:6px}
+ .visual-points span{font-size:.68rem;padding:4px 8px}
+ .photo-grid{grid-template-columns:1.1fr .9fr;grid-template-rows:100px 100px;min-height:210px;gap:8px}
+ .photo:first-child{grid-column:1;grid-row:span 2}
+ .photo:nth-child(2){grid-column:2;grid-row:1}
+ .photo:nth-child(3){grid-column:2;grid-row:2}
+ .visual-brand{align-items:flex-start;gap:8px}
+ .visual-brand span{font-size:.7rem}
+ .visual-brand strong{font-size:.9rem}
+ .card{padding:21px;border-radius:22px}
+}
+@media(prefers-reduced-motion:reduce){.photo img{transition:none}}
+
 </style></head>
 <body>
 <header><div class="nav"><a class="logo" href="index.html">خط <b>سمپاد</b></a><nav><a href="index.html">بازگشت به خانه ←</a></nav></div></header>
 <main>
-<section class="intro"><span class="eyebrow">حساب کاربری خط سمپاد</span><h1>شروع مسیر پیشرفت</h1><p>برای استفاده از آزمون‌ها و امکانات آموزشی، وارد شو یا حساب جدید بساز.</p></section>
+<section class="intro"><span class="eyebrow"><i></i> همراه مطمئن مسیر یادگیری</span><h1>آینده‌ات را <em>هوشمندانه</em> بساز</h1><p>یک حساب بساز و مسیر یادگیری، آزمون‌ها و پیشرفتت را یک‌جا دنبال کن.</p></section>
 <div class="auth-layout">
 <section class="visual-panel" aria-label="تصاویر آموزشی خط سمپاد">
-<div><h2 class="visual-title">یادگیری، تمرین، پیشرفت</h2><p class="visual-sub">هر قدم کوچک، تو را به هدف‌های بزرگ‌تر نزدیک می‌کند.</p></div>
+<div class="visual-heading"><span class="visual-kicker">KHAT SAMPAD · LEARNING SPACE</span><h2 class="visual-title">دانایی، آغاز <b>هر موفقیت</b> است.</h2><p class="visual-sub">با برنامه‌ریزی، تمرین هدفمند و سنجش پیشرفت، قدم‌به‌قدم به هدف‌هایت نزدیک شو.</p><div class="visual-points"><span>✦ آزمون‌های هدفمند</span><span>✦ مسیر رشد شخصی</span><span>✦ یادگیری عمیق</span></div></div>
 <div class="photo-grid">
 <div class="photo"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85" alt="فضای آموزشی" loading="lazy"><span>آینده از یادگیری شروع می‌شود</span></div>
 <div class="photo"><img src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=600&q=85" alt="کتاب و مطالعه" loading="lazy"><span>مطالعهٔ هدفمند</span></div>
 <div class="photo"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=85" alt="آزمایش علمی" loading="lazy"><span>کشف و دانایی</span></div>
 <div class="photo"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=85" alt="یادداشت‌برداری" loading="lazy"><span>برنامه‌ریزی و موفقیت</span></div>
-</div><div class="visual-brand"><span>مسیر پیشرفت، با علم تو ساخته می‌شود</span><strong>خط سمپاد</strong></div>
+</div><div class="visual-brand"><div><small>هر روز، یک قدم جلوتر</small><span>مسیر پیشرفت با دانش تو ساخته می‌شود.</span></div><strong>خط سمپاد <b>✦</b></strong></div>
 </section>
 <section class="auth-panel">
 <div class="auth-tabs" role="tablist" aria-label="جابجایی بین ثبت‌نام و ورود">
